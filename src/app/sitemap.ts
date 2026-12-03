@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "https://www.devitytechnologies.com"
   ).replace(/\/$/, "");
 
+  // Public routes only — /admin is intentionally excluded from the sitemap.
   const routes = [
     { path: "", changefreq: "weekly", priority: 1.0 },
     { path: "/services", changefreq: "monthly", priority: 0.9 },
